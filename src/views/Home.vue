@@ -101,7 +101,7 @@ const process = [
 ]
 
 // 首页精选：手动指定代表作，按作品 id 对应到游戏页索引
-const featuredIds = ['vegetable-ninja', 'refuge', 'rabbit', 'pindou']
+const featuredIds = ['vegetable-ninja', 'balls', 'rabbit', 'pindou']
 const featuredWorks = computed(() => featuredIds
   .map((id) => works.find((game) => game.id === id))
   .filter(Boolean))

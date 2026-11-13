@@ -14,7 +14,6 @@ import cover2048 from '../assets/covers/2048.png'
 import meowMeowCover from '../assets/covers/meow-meow.png'
 import civilizationsWarCover from '../assets/covers/civilizations-war.png'
 import pindouCover from '../assets/covers/pindou-beads.png'
-import refugeCover from '../assets/covers/refuge-survival.png'
 import vegetableNinjaCover from '../assets/covers/vegetable-ninja.png'
 import royalDuelCover from '../assets/covers/royal-duel.png'
 import ballsCover from '../assets/covers/balls.png'
@@ -315,34 +314,6 @@ export const works = [
       '点上方豆条选中一种颜色，再点下方孔板把这种颜色的拼豆铺到孔位上',
       '左上角菜单可以切换要拼的形状（试玩 / 菠萝）',
       '跟着手指引导依次取用颜色，把图案完整拼出来',
-    ],
-  },
-  {
-    id: 'refuge',
-    title: 'ZOMBIE SURVIVAL',
-    subtitle: '尸控防线',
-    group: '试玩',
-    type: '经营',
-    label: '点击 / 建造',
-    dimension: '2D',
-    colors: ['#306f9f', '#e7a13d'],
-    cover: refugeCover,
-    description: '暴雪封城后的地下避难所经营试玩：靠村民持续产出金币，点火堆、用镐子开挖新空间，把简陋地窖扩建成地下堡垒。',
-    longDescription: '这是一款 2D 竖屏的避难所经营试玩。幸存者退守在地下空间，村民会持续产出金币；玩家点击底部的火堆、镐子等道具卡，用它们点亮房间、开挖标价的空槽。顶部显示金币和入住进度，随着设施与房间补齐，简陋的地窖会一步步扩建成更完整的避难所。',
-    engine: 'Cocos Creator 3.x',
-    platform: 'Web / H5',
-    tags: ['避难所', '经营建造', '资源管理', '僵尸生存'],
-    hasPlayable: true,
-    playableSrc: '/playable/refuge.html',
-    iframeTip: '已挂载 · 攒金币、点火堆，用镐子扩建避难所',
-    orientationSwitch: {
-      defaultMode: 'portrait',
-      hint: '这个试玩支持横竖屏切换，可用试玩框下方按钮切换当前画面方向。',
-    },
-    controls: [
-      '金币会随时间持续增加，攒够后就能继续改造地下空间',
-      '点击底部道具卡使用火堆等设施，让房间逐步运转起来',
-      '点镐子选中道具后再点标价空槽，花金币挖出新的地下空间',
     ],
   },
   {
