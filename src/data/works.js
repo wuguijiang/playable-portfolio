@@ -17,6 +17,7 @@ import pindouCover from '../assets/covers/pindou-beads.png'
 import vegetableNinjaCover from '../assets/covers/vegetable-ninja.png'
 import royalDuelCover from '../assets/covers/royal-duel.png'
 import ballsCover from '../assets/covers/balls.png'
+import fantasyTreasureCover from '../assets/covers/fantasy-treasure.png'
 
 export const works = [
   {
@@ -387,6 +388,34 @@ export const works = [
       '按住屏幕任意位置拖动，整个盘面会跟着倾斜，松手回正',
       '靠重力把红球滚进顶部的绿色圆环就算过关，一共 10 关',
       '掉进带橙色描边的黑洞会回到本关起点，慢慢倾斜比猛甩更好控制',
+    ],
+  },
+  {
+    id: 'fantasy-treasure',
+    title: 'FANTASY MERGE',
+    subtitle: '奇幻寻宝',
+    group: '试玩',
+    type: '合成',
+    label: '拖拽 / 二合',
+    dimension: '2D',
+    colors: ['#7fb05a', '#f7c948'],
+    cover: fantasyTreasureCover,
+    description: '奇幻营地里的英雄装备二合试玩：拖动相同装备合成升级，吹散棋盘云雾，逐步解锁中央传奇宝箱。',
+    longDescription: '这是一款轻量单文件 HTML5 奇幻装备二合试玩广告，采用扁平厚描边休闲卡通画风。7×11 的冒险石板棋盘上铺满了武器、魔药、晶石与魔法卷轴等英雄装备，大多数格子最初被云雾封住；按住已解锁的道具拖到同款道具上松手，即可二合升级为更高阶装备，并吹散周围格子的云雾开启新路线。棋盘沿四条主合成链递进——木短剑一路合到圣光剑、蓝瓶合到传说魔药、原石合到圣晶座、羊皮卷合到魔法典籍——每完成一条终极装备，顶部传奇宝箱上的大云雾就会退散一层，同时爆出金币与红宝石飞向顶部数值栏。四层云雾散尽后，传奇宝箱在旋转金光与星尘中完整揭晓。全程带有智能拖拽手势引导与全套音效，并支持横竖屏自适应切换。',
+    engine: 'HTML5 / 原生 JS',
+    platform: 'Web / H5',
+    tags: ['二合', '拖拽合成', '拨云解雾', '奇幻寻宝'],
+    hasPlayable: true,
+    playableSrc: '/playable/fantasy-treasure.html',
+    iframeTip: '已挂载 · 拖动两件相同装备二合升级，拨开云雾解锁宝箱',
+    orientationSwitch: {
+      defaultMode: 'portrait',
+      hint: '这个试玩支持横竖屏切换，可用试玩框下方按钮切换当前画面方向。',
+    },
+    controls: [
+      '按住已解锁的英雄装备，拖到另一件相同装备上松手即可二合升级',
+      '每次合成会吹散周围格子的云雾，停顿片刻会出现拖拽手势引导',
+      '依次合出圣光剑、传说魔药、圣晶座与魔法典籍，即可拨散传奇宝箱的全部云雾通关',
     ],
   },
 ]

@@ -216,6 +216,10 @@ function isEngineReady() {
     const canvas = doc.getElementById('GameCanvas') || doc.querySelector('canvas')
     if (canvas && canvas.width > 0 && canvas.height > 0
         && (canvas.width !== 300 || canvas.height !== 150)) return true
+
+    // 纯 DOM 试玩信号（无 Canvas 引擎）：舞台挂载且棋盘道具已渲染
+    if (doc.readyState === 'complete' && doc.getElementById('stage')
+        && doc.querySelector('#items-layer .tile')) return true
   } catch (err) {
     return false // 探测不到就交给超时兜底
   }
