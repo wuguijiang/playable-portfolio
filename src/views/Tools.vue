@@ -1,51 +1,51 @@
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
-import serviceImage from '../assets/tools/cocos-mcp-service.png'
-import connectionImage from '../assets/tools/cocos-mcp-connection.png'
-import settingsImage from '../assets/tools/cocos-mcp-settings.png'
-import toolsImage from '../assets/tools/cocos-mcp-tools.png'
-import connectedImage from '../assets/tools/cocos-mcp-connected.jpg'
-import desktopAssistantImage from '../assets/tools/cocos-desktop-assistant.png'
-import sandboxConsoleImage from '../assets/tools/playable-sandbox-console.png'
-import imageCompressorImage from '../assets/tools/image-compressor.png'
-import mcpInstall01 from '../assets/tools/mcp-install-01-extensions.jpg'
-import mcpInstall02 from '../assets/tools/mcp-install-02-menu.png'
-import mcpInstall03 from '../assets/tools/mcp-install-03-manager.png'
-import mcpInstall04 from '../assets/tools/mcp-install-04-open-console.png'
-import mcpInstall05 from '../assets/tools/mcp-install-05-running.png'
-import mcpConfig01 from '../assets/tools/mcp-config-01-copy-url.jpg'
-import mcpConfig02 from '../assets/tools/mcp-config-02-settings.jpg'
-import mcpConfig03 from '../assets/tools/mcp-config-03-plugins.jpg'
-import mcpConfig04 from '../assets/tools/mcp-config-04-add-mcp.jpg'
-import mcpConfig05 from '../assets/tools/mcp-config-05-form.jpg'
-import mcpConfig06 from '../assets/tools/mcp-config-06-waiting.jpg'
-import mcpConfig07 from '../assets/tools/mcp-config-07-test.png'
-import mcpConfig08 from '../assets/tools/mcp-config-08-connected.jpg'
-import zhilingqiuLogoImage from '../assets/tools/zhilingqiu-logo.png'
-import zhilingqiuManagerImage from '../assets/tools/zhilingqiu-manager.png'
-import zhilingqiuBallImage from '../assets/tools/zhilingqiu-ball.png'
-import assistantHome from '../assets/tools/assistant-01-home.png'
-import assistantExt01 from '../assets/tools/assistant-02-extinstall-1.png'
-import assistantExt02 from '../assets/tools/assistant-03-extinstall-2.png'
-import assistantExtFolder from '../assets/tools/assistant-04-extfolder.png'
-import assistantExtsThree from '../assets/tools/assistant-05-exts-three.png'
-import assistantEmpty01 from '../assets/tools/assistant-10-empty-1.png'
-import assistantEmpty02 from '../assets/tools/assistant-11-empty-2.png'
-import assistantFolderBtn from '../assets/tools/assistant-12-create-folder-btn.png'
-import assistantFolderResult from '../assets/tools/assistant-13-folder-result.png'
-import assistantFolderTree from '../assets/tools/assistant-14-folder-tree.png'
-import assistantSceneDefault from '../assets/tools/assistant-15-scene-default.png'
-import assistantSceneBtn from '../assets/tools/assistant-16-create-scene-btn.png'
-import assistantSceneResult from '../assets/tools/assistant-17-scene-create-result.png'
-import assistantSceneHierarchy from '../assets/tools/assistant-18-scene-hierarchy.png'
-import assistantSandboxEntry from '../assets/tools/assistant-19-sandbox-entry.png'
-import assistantSandboxPreview from '../assets/tools/assistant-20-sandbox-preview.png'
-import assistantImgTabs from '../assets/tools/assistant-21-img-tabs.png'
-import assistantCompress from '../assets/tools/assistant-22-compress.png'
-import assistantResize from '../assets/tools/assistant-23-resize.png'
-import assistantEdit from '../assets/tools/assistant-24-edit.png'
-import assistantMerge from '../assets/tools/assistant-25-merge.png'
-import assistantFeedbackUI from '../assets/tools/assistant-26-feedback-ui.png'
+import serviceImage from '../assets/tools/cocos-mcp-service.webp'
+import connectionImage from '../assets/tools/cocos-mcp-connection.webp'
+import settingsImage from '../assets/tools/cocos-mcp-settings.webp'
+import toolsImage from '../assets/tools/cocos-mcp-tools.webp'
+import connectedImage from '../assets/tools/cocos-mcp-connected.webp'
+import desktopAssistantImage from '../assets/tools/cocos-desktop-assistant.webp'
+import sandboxConsoleImage from '../assets/tools/playable-sandbox-console.webp'
+import imageCompressorImage from '../assets/tools/image-compressor.webp'
+import mcpInstall01 from '../assets/tools/mcp-install-01-extensions.webp'
+import mcpInstall02 from '../assets/tools/mcp-install-02-menu.webp'
+import mcpInstall03 from '../assets/tools/mcp-install-03-manager.webp'
+import mcpInstall04 from '../assets/tools/mcp-install-04-open-console.webp'
+import mcpInstall05 from '../assets/tools/mcp-install-05-running.webp'
+import mcpConfig01 from '../assets/tools/mcp-config-01-copy-url.webp'
+import mcpConfig02 from '../assets/tools/mcp-config-02-settings.webp'
+import mcpConfig03 from '../assets/tools/mcp-config-03-plugins.webp'
+import mcpConfig04 from '../assets/tools/mcp-config-04-add-mcp.webp'
+import mcpConfig05 from '../assets/tools/mcp-config-05-form.webp'
+import mcpConfig06 from '../assets/tools/mcp-config-06-waiting.webp'
+import mcpConfig07 from '../assets/tools/mcp-config-07-test.webp'
+import mcpConfig08 from '../assets/tools/mcp-config-08-connected.webp'
+import zhilingqiuLogoImage from '../assets/tools/zhilingqiu-logo.webp'
+import zhilingqiuManagerImage from '../assets/tools/zhilingqiu-manager.webp'
+import zhilingqiuBallImage from '../assets/tools/zhilingqiu-ball.webp'
+import assistantHome from '../assets/tools/assistant-01-home.webp'
+import assistantExt01 from '../assets/tools/assistant-02-extinstall-1.webp'
+import assistantExt02 from '../assets/tools/assistant-03-extinstall-2.webp'
+import assistantExtFolder from '../assets/tools/assistant-04-extfolder.webp'
+import assistantExtsThree from '../assets/tools/assistant-05-exts-three.webp'
+import assistantEmpty01 from '../assets/tools/assistant-10-empty-1.webp'
+import assistantEmpty02 from '../assets/tools/assistant-11-empty-2.webp'
+import assistantFolderBtn from '../assets/tools/assistant-12-create-folder-btn.webp'
+import assistantFolderResult from '../assets/tools/assistant-13-folder-result.webp'
+import assistantFolderTree from '../assets/tools/assistant-14-folder-tree.webp'
+import assistantSceneDefault from '../assets/tools/assistant-15-scene-default.webp'
+import assistantSceneBtn from '../assets/tools/assistant-16-create-scene-btn.webp'
+import assistantSceneResult from '../assets/tools/assistant-17-scene-create-result.webp'
+import assistantSceneHierarchy from '../assets/tools/assistant-18-scene-hierarchy.webp'
+import assistantSandboxEntry from '../assets/tools/assistant-19-sandbox-entry.webp'
+import assistantSandboxPreview from '../assets/tools/assistant-20-sandbox-preview.webp'
+import assistantImgTabs from '../assets/tools/assistant-21-img-tabs.webp'
+import assistantCompress from '../assets/tools/assistant-22-compress.webp'
+import assistantResize from '../assets/tools/assistant-23-resize.webp'
+import assistantEdit from '../assets/tools/assistant-24-edit.webp'
+import assistantMerge from '../assets/tools/assistant-25-merge.webp'
+import assistantFeedbackUI from '../assets/tools/assistant-26-feedback-ui.webp'
 
 const protocolSteps = [
   {
@@ -617,7 +617,7 @@ onBeforeUnmount(() => {
             <span class="mcp-console-name">{{ activeTool.index }} / {{ activeTool.eyebrow }}</span>
             <span class="mcp-connected"><i aria-hidden="true"></i> {{ activeTool.id === 'mcp' ? 'Codex 已接入' : '独立工具' }}</span>
           </div>
-          <img :src="activeTool.image" :alt="activeTool.alt" />
+          <img :src="activeTool.image" :alt="activeTool.alt" decoding="async" />
           <figcaption>{{ activeTool.caption }}</figcaption>
         </figure>
       </div>
@@ -667,14 +667,14 @@ onBeforeUnmount(() => {
 
       <div class="mcp-proof-grid">
         <figure class="mcp-screen mcp-screen--service">
-          <img :src="serviceImage" alt="Cocos MCP 控制台中的本地服务运行状态和监听端口 3000" />
+          <img :src="serviceImage" alt="Cocos MCP 控制台中的本地服务运行状态和监听端口 3000" loading="lazy" decoding="async" />
           <figcaption>
             <span>服务已启动</span>
             <b>本地监听 · 等待客户端</b>
           </figcaption>
         </figure>
         <figure class="mcp-screen mcp-screen--connected">
-          <img :src="connectedImage" alt="Cocos MCP 控制台显示 Codex 已接入和 cocos asset 工具调用成功" />
+          <img :src="connectedImage" alt="Cocos MCP 控制台显示 Codex 已接入和 cocos asset 工具调用成功" loading="lazy" decoding="async" />
           <figcaption>
             <span>真实客户端已接入</span>
             <b>握手、最近调用、耗时与错误</b>
@@ -738,7 +738,7 @@ onBeforeUnmount(() => {
         </p>
       </div>
       <figure class="mcp-screen mcp-screen--settings">
-        <img :src="settingsImage" alt="Cocos MCP 服务设置页，包含监听端口、请求超时、Codex 接入地址和一键自检" />
+        <img :src="settingsImage" alt="Cocos MCP 服务设置页，包含监听端口、请求超时、Codex 接入地址和一键自检" loading="lazy" decoding="async" />
         <figcaption>项目级配置避免影响全局 Codex 环境，同时保留可复制、可恢复的接入过程。</figcaption>
       </figure>
     </section>
@@ -783,11 +783,11 @@ onBeforeUnmount(() => {
 
         <div class="mcp-gallery-grid">
           <figure class="mcp-screen mcp-screen--connection">
-            <img :src="connectionImage" alt="Cocos MCP 客户端连接详情，显示最近客户端、最后握手、最后调用和最后错误" />
+            <img :src="connectionImage" alt="Cocos MCP 客户端连接详情，显示最近客户端、最后握手、最后调用和最后错误" loading="lazy" decoding="async" />
             <figcaption>客户端活动面板</figcaption>
           </figure>
           <figure class="mcp-screen mcp-screen--tools">
-            <img :src="toolsImage" alt="Cocos MCP 工具列表，列出场景、节点、组件、资源和脚本等工具开关" />
+            <img :src="toolsImage" alt="Cocos MCP 工具列表，列出场景、节点、组件、资源和脚本等工具开关" loading="lazy" decoding="async" />
             <figcaption>10 个可配置工具</figcaption>
           </figure>
         </div>
@@ -856,7 +856,7 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
 
         <div class="mcp-install-gallery">
           <figure v-for="(img, i) in activeTool.installImgs" :key="i">
-            <img :src="img.src" :alt="img.cap" />
+            <img :src="img.src" :alt="img.cap" loading="lazy" decoding="async" />
             <figcaption>{{ img.cap }}</figcaption>
           </figure>
         </div>
@@ -877,7 +877,7 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
       <div class="mcp-config-steps">
         <figure v-for="(img, i) in activeTool.configImgs" :key="i">
           <span class="mcp-step-no">{{ i + 1 }}</span>
-          <img :src="img.src" :alt="img.cap" />
+          <img :src="img.src" :alt="img.cap" loading="lazy" decoding="async" />
           <figcaption>{{ img.cap }}</figcaption>
         </figure>
       </div>
@@ -1015,7 +1015,7 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
         </header>
 
         <figure class="assistant-home-screen">
-          <img :src="activeTool.homeOverview.image" :alt="activeTool.homeOverview.caption" />
+          <img :src="activeTool.homeOverview.image" :alt="activeTool.homeOverview.caption" loading="lazy" decoding="async" />
           <figcaption>{{ activeTool.homeOverview.caption }}</figcaption>
         </figure>
 
@@ -1057,14 +1057,14 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
           </div>
           <div class="assistant-gallery assistant-gallery--2col">
             <figure v-for="(g, i) in activeTool.extInstall.gallery" :key="i">
-              <img :src="g.src" :alt="g.cap" />
+              <img :src="g.src" :alt="g.cap" loading="lazy" decoding="async" />
               <figcaption>{{ g.cap }}</figcaption>
             </figure>
           </div>
           <p class="assistant-note">安装完成后，项目内会多出 extensions 文件夹，包含三个插件。</p>
           <div class="assistant-gallery assistant-gallery--2col">
             <figure v-for="(g, i) in activeTool.extInstall.postInstall" :key="i">
-              <img :src="g.src" :alt="g.cap" />
+              <img :src="g.src" :alt="g.cap" loading="lazy" decoding="async" />
               <figcaption>{{ g.cap }}</figcaption>
             </figure>
           </div>
@@ -1089,7 +1089,7 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
           </div>
           <div class="assistant-gallery assistant-gallery--3col">
             <figure v-for="(g, i) in activeTool.folderCreate.gallery" :key="i">
-              <img :src="g.src" :alt="g.cap" />
+              <img :src="g.src" :alt="g.cap" loading="lazy" decoding="async" />
               <figcaption>{{ g.cap }}</figcaption>
             </figure>
           </div>
@@ -1115,7 +1115,7 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
           </div>
           <div class="assistant-gallery assistant-gallery--2col">
             <figure v-for="(g, i) in activeTool.sceneTemplate.gallery" :key="i">
-              <img :src="g.src" :alt="g.cap" />
+              <img :src="g.src" :alt="g.cap" loading="lazy" decoding="async" />
               <figcaption>{{ g.cap }}</figcaption>
             </figure>
           </div>
@@ -1138,7 +1138,7 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
           </div>
           <div class="assistant-gallery assistant-gallery--2col">
             <figure v-for="(g, i) in activeTool.sandbox.gallery" :key="i">
-              <img :src="g.src" :alt="g.cap" />
+              <img :src="g.src" :alt="g.cap" loading="lazy" decoding="async" />
               <figcaption>{{ g.cap }}</figcaption>
             </figure>
           </div>
@@ -1154,7 +1154,7 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
             <p>{{ activeTool.imageEditor.impl }}</p>
           </article>
           <figure class="assistant-tabs">
-            <img :src="activeTool.imageEditor.tabsImage" alt="图片编辑六大功能标签页" />
+            <img :src="activeTool.imageEditor.tabsImage" alt="图片编辑六大功能标签页" loading="lazy" decoding="async" />
             <figcaption>功能导航：压缩图片 · 像素压缩 · 调整图片大小 · 编辑图片 · 合并图片 · 智能抠图</figcaption>
           </figure>
           <div class="assistant-img-features">
@@ -1171,7 +1171,7 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
                 <li v-for="s in f.settings" :key="s">{{ s }}</li>
               </ul>
               <figure v-if="f.image" class="assistant-img-feature-shot">
-                <img :src="f.image" :alt="f.name" />
+                <img :src="f.image" :alt="f.name" loading="lazy" decoding="async" />
               </figure>
             </article>
           </div>
@@ -1233,7 +1233,7 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
             </article>
           </div>
           <figure class="assistant-feedback-shot">
-            <img :src="activeTool.aiFeedback.image" alt="AI 反馈转译：测试反馈助手界面" />
+            <img :src="activeTool.aiFeedback.image" alt="AI 反馈转译：测试反馈助手界面" loading="lazy" decoding="async" />
             <figcaption>AI 反馈转译：左侧对话 + 右侧输入区（截图 / 测试反馈复选框 / 发送），支持复制最后回复和新对话。</figcaption>
           </figure>
         </section>
@@ -1258,11 +1258,11 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
 
         <section class="zlq-screens">
           <figure class="zlq-screen zlq-screen--manager">
-            <img :src="activeTool.managerImage" alt="指令球小扣 - 提示词管理窗口三栏布局" />
+            <img :src="activeTool.managerImage" alt="指令球小扣 - 提示词管理窗口三栏布局" loading="lazy" decoding="async" />
             <figcaption><span>提示词管理窗口</span><b>分组导航 · 提示词列表 · 编辑面板</b></figcaption>
           </figure>
           <figure class="zlq-screen zlq-screen--ball">
-            <img :src="activeTool.ballImage" alt="指令球小扣 - 透明悬浮球与快捷提示词面板" />
+            <img :src="activeTool.ballImage" alt="指令球小扣 - 透明悬浮球与快捷提示词面板" loading="lazy" decoding="async" />
             <figcaption><span>悬浮球 & 快捷面板</span><b>透明置顶 · 移入展开 · 单击复制</b></figcaption>
           </figure>
         </section>
@@ -1436,7 +1436,7 @@ npm run build</code><span>PowerShell / 扩展目录</span></pre>
         </header>
 
         <figure>
-          <img :src="activeTool.image" :alt="activeTool.alt" />
+          <img :src="activeTool.image" :alt="activeTool.alt" decoding="async" />
           <figcaption>{{ activeTool.caption }}</figcaption>
         </figure>
 

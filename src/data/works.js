@@ -2,22 +2,22 @@
 // Home.vue / Play.vue / Tools.vue 都会用到
 // dimension: 2D 或 3D（替代之前的 duration / 时长）
 
-import tetrisCover from '../assets/covers/tetris.jpg'
-import beachToastCover from '../assets/covers/beach-toast.png'
-import rabbitCover from '../assets/covers/rabbit-search.png'
-import lianliankanCover from '../assets/covers/lianliankan-forest.png'
-import xiangqiCover from '../assets/covers/xiangqi.png'
-import daxiguaCover from '../assets/covers/daxigua.png'
-import feixingqiCover from '../assets/covers/feixingqi.png'
-import gobangCover from '../assets/covers/gobang.png'
-import cover2048 from '../assets/covers/2048.png'
-import meowMeowCover from '../assets/covers/meow-meow.png'
-import civilizationsWarCover from '../assets/covers/civilizations-war.png'
-import pindouCover from '../assets/covers/pindou-beads.png'
-import vegetableNinjaCover from '../assets/covers/vegetable-ninja.png'
-import royalDuelCover from '../assets/covers/royal-duel.png'
-import ballsCover from '../assets/covers/balls.png'
-import fantasyTreasureCover from '../assets/covers/fantasy-treasure.png'
+import tetrisCover from '../assets/covers/tetris.webp'
+import beachToastCover from '../assets/covers/beach-toast.webp'
+import rabbitCover from '../assets/covers/rabbit-search.webp'
+import lianliankanCover from '../assets/covers/lianliankan-forest.webp'
+import xiangqiCover from '../assets/covers/xiangqi.webp'
+import daxiguaCover from '../assets/covers/daxigua.webp'
+import feixingqiCover from '../assets/covers/feixingqi.webp'
+import gobangCover from '../assets/covers/gobang.webp'
+import cover2048 from '../assets/covers/2048.webp'
+import meowMeowCover from '../assets/covers/meow-meow.webp'
+import civilizationsWarCover from '../assets/covers/civilizations-war.webp'
+import pindouCover from '../assets/covers/pindou-beads.webp'
+import vegetableNinjaCover from '../assets/covers/vegetable-ninja.webp'
+import royalDuelCover from '../assets/covers/royal-duel.webp'
+import ballsCover from '../assets/covers/balls.webp'
+import fantasyTreasureCover from '../assets/covers/fantasy-treasure.webp'
 
 export const works = [
   {

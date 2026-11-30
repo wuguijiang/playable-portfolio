@@ -1,7 +1,7 @@
 <script setup>
 import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
-import shiLogo from './assets/shi-logo.png'
+import shiLogo from './assets/shi-logo.webp'
 
 const route = useRoute()
 const menuOpen = ref(false)

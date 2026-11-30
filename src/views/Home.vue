@@ -187,7 +187,7 @@ function workHref(game) {
           :style="{ '--primary': game.colors[0], '--secondary': game.colors[1] }"
         >
           <div class="card-art">
-            <img :src="game.cover" :alt="`${game.subtitle}游戏封面`" />
+            <img :src="game.cover" :alt="`${game.subtitle}游戏封面`" loading="lazy" decoding="async" />
             <span class="art-tag">COCOS · {{ game.dimension }}</span>
           </div>
           <div class="card-info">

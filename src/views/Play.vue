@@ -430,7 +430,7 @@ function groupCount(group) {
           <div class="phone-screen">
             <!-- 未挂载时显示封面 + 开始按钮 -->
             <div v-if="!iframeMounted || !active.playableSrc" class="play-cover">
-              <img :src="active.cover" :alt="`${active.subtitle}游戏封面`" />
+              <img :src="active.cover" :alt="`${active.subtitle}游戏封面`" decoding="async" />
               <div class="play-cover-overlay">
                 <button
                   type="button"
@@ -460,7 +460,7 @@ function groupCount(group) {
             <!-- 加载遮罩：盖住引擎初始化期间的黑屏，封面打底所以永远不是纯黑 -->
             <transition name="play-loader">
               <div v-if="showLoader" class="play-loader">
-                <img class="play-loader-bg" :src="active.cover" alt="" aria-hidden="true" />
+                <img class="play-loader-bg" :src="active.cover" alt="" aria-hidden="true" decoding="async" />
                 <div class="play-loader-veil" aria-hidden="true"></div>
                 <div class="play-loader-body">
                   <svg class="play-loader-ring" viewBox="0 0 100 100" aria-hidden="true">
@@ -588,7 +588,7 @@ function groupCount(group) {
           @click="selectGame(game)"
         >
           <div class="more-game-art">
-            <img :src="game.cover" :alt="`${game.subtitle}游戏封面`" />
+            <img :src="game.cover" :alt="`${game.subtitle}游戏封面`" loading="lazy" decoding="async" />
             <span class="more-game-badge" :class="game.group === '试玩' ? 'playable' : 'mini'">{{ game.group }}</span>
             <span v-if="game.id === activeId" class="more-game-now">正在玩</span>
           </div>

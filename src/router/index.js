@@ -1,13 +1,10 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
-import Home from '../views/Home.vue'
-import Play from '../views/Play.vue'
-import Tools from '../views/Tools.vue'
 
 const routes = [
-  { path: '/', name: 'home', component: Home },
-  { path: '/tools', name: 'tools', component: Tools },
+  { path: '/', name: 'home', component: () => import('../views/Home.vue') },
+  { path: '/tools', name: 'tools', component: () => import('../views/Tools.vue') },
   { path: '/works', redirect: '/tools' },
-  { path: '/play', name: 'play', component: Play },
+  { path: '/play', name: 'play', component: () => import('../views/Play.vue') },
 ]
 
 const router = createRouter({
