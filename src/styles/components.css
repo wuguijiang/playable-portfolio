@@ -1,0 +1,335 @@
+/* ============================================================
+   Components —— 全站复用按钮、筛选条、表格、代码块与过渡动效
+   ============================================================ */
+
+/* ---------- 按钮 ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 12px 22px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition:
+    transform 0.22s var(--ease-out),
+    background-color 0.22s ease,
+    color 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.btn-primary {
+  background: var(--ink);
+  color: #fff;
+  box-shadow: 0 8px 20px -12px rgba(13, 29, 38, 0.55);
+}
+
+.btn-primary:hover {
+  background: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -12px rgba(13, 138, 114, 0.55);
+}
+
+.btn-ghost {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+
+.btn-ghost:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--surface-tint);
+  transform: translateY(-2px);
+}
+
+.btn-outline-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 700;
+  transition: all 0.22s var(--ease-out);
+}
+
+.btn-outline-dark:hover {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+  transform: translateX(2px);
+}
+
+/* ---------- 筛选条 ---------- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filters button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s var(--ease-out);
+}
+
+.filters button:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.filters button.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+  box-shadow: 0 8px 18px -10px rgba(13, 29, 38, 0.45);
+}
+
+.filter-count {
+  color: var(--muted);
+  font: 500 11.5px var(--font-mono);
+}
+
+.filters button.active .filter-count {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* ---------- 数据表格 ---------- */
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  box-shadow: var(--shadow-xs);
+  -webkit-overflow-scrolling: touch;
+}
+
+.data-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.data-table thead th {
+  padding: 13px 18px;
+  text-align: left;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+  background: var(--surface-soft);
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.data-table tbody td {
+  padding: 14px 18px;
+  color: var(--ink-2);
+  border-bottom: 1px solid var(--line-2);
+  line-height: 1.7;
+  vertical-align: top;
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.data-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.data-table tbody tr:hover {
+  background: var(--surface-tint);
+}
+
+.data-table .table-name {
+  color: var(--primary-hover);
+  font: 600 12.5px var(--font-mono);
+  white-space: nowrap;
+}
+
+.data-table .table-strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ---------- 代码块 ---------- */
+.code-block {
+  position: relative;
+  margin: 0;
+  padding: 22px 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-md);
+  background: var(--surface-dark);
+  color: #dbe8f0;
+  overflow-x: auto;
+  box-shadow: var(--shadow-card);
+}
+
+.code-block code {
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: 500 13px/1.85 var(--font-mono);
+  white-space: pre;
+}
+
+.code-block > span {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  color: #7c96a4;
+  font: 500 10.5px var(--font-mono);
+  letter-spacing: 0.05em;
+}
+
+/* ---------- 标签胶囊 ---------- */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink-2);
+  background: var(--surface);
+  font: 500 11px var(--font-mono);
+  letter-spacing: 0.03em;
+}
+
+/* ---------- 路由切换过渡 ---------- */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.24s ease, transform 0.24s var(--ease-out);
+}
+
+.fade-enter-from {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.fade-leave-to {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+/* ---------- 品牌微动效 ---------- */
+@keyframes text-sheen {
+  0% {
+    background-position: 200% 50%;
+  }
+  60%,
+  100% {
+    background-position: -200% 50%;
+  }
+}
+
+.has-text-sheen {
+  position: relative;
+  display: inline-block;
+}
+
+.has-text-sheen::after {
+  content: attr(data-sheen);
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, 0.78) 50%, transparent 70%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: text-sheen 6s ease-in-out infinite;
+  animation-delay: 0.8s;
+  pointer-events: none;
+  white-space: pre;
+}
+
+@keyframes btn-sheen {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  55%,
+  100% {
+    transform: translateX(250%) skewX(-22deg);
+  }
+}
+
+.has-btn-sheen {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.has-btn-sheen::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 42%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transform: translateX(-140%) skewX(-22deg);
+  animation: btn-sheen 6.2s ease-in-out infinite;
+  animation-delay: 1.2s;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.has-btn-sheen > * {
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes gradient-flow {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.has-gradient-text {
+  display: inline-block;
+  background: linear-gradient(108deg, #0d1d26 0%, #0d6e66 42%, #0d8a72 72%, #1d8ba8 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: gradient-flow 10s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .has-text-sheen::after,
+  .has-btn-sheen::after,
+  .has-gradient-text {
+    animation: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .btn {
+    padding: 11px 18px;
+    font-size: 13.5px;
+  }
+}

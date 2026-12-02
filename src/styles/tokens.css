@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800;900&display=swap');
+
+/* ============================================================
+   Design Tokens —— 全站统一设计变量（呼应梨花詩青玉印记）
+   ============================================================ */
+:root {
+  /* 画布与表面 */
+  --bg: #f6f9fa;
+  --surface: #ffffff;
+  --surface-soft: #eef4f6;
+  --surface-tint: #f0f8f6;
+  --surface-dark: #0e1c24;
+  --surface-dark-2: #152833;
+
+  /* 文字层级 */
+  --ink: #0d1d26;
+  --ink-2: #384e5c;
+  --muted: #687f8e;
+  --ink-on-dark: #edf6f7;
+  --muted-on-dark: #9fb7c2;
+
+  /* 线条 */
+  --line: #dde6ea;
+  --line-2: #e9f0f3;
+  --line-strong: #c5d4dc;
+  --line-dark: rgba(255, 255, 255, 0.12);
+
+  /* 品牌主题色（青玉 + 薄荷高光） */
+  --primary: #0d8a72;
+  --primary-hover: #0a6f5c;
+  --primary-bright: #34d399;
+  --primary-mint: #55d6bb;
+  --primary-soft: #e5f6f2;
+  --primary-border: #bce5db;
+
+  /* 辅助色 */
+  --accent: #e86c3a;
+  --accent-soft: #fff2eb;
+  --blue: #2563eb;
+  --blue-soft: #eaf1ff;
+  --purple: #7c3aed;
+  --purple-soft: #f3ecff;
+  --green: #16a34a;
+  --green-soft: #e8f7ee;
+
+  /* 圆角规范 */
+  --radius-xl: 24px;
+  --radius: 18px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --radius-xs: 6px;
+
+  /* 区块垂直节奏 */
+  --section: 84px;
+  --section-mobile: 56px;
+
+  /* 阴影层级 */
+  --shadow-xs: 0 1px 2px rgba(13, 29, 38, 0.04);
+  --shadow-card: 0 1px 2px rgba(13, 29, 38, 0.04), 0 12px 30px -18px rgba(13, 29, 38, 0.14);
+  --shadow-hover: 0 18px 40px -20px rgba(13, 138, 114, 0.28), 0 4px 12px -4px rgba(13, 29, 38, 0.06);
+  --shadow-float: 0 24px 56px -20px rgba(13, 29, 38, 0.26);
+
+  /* 字体 */
+  --font-sans: 'Noto Sans SC', 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Manrope', 'Noto Sans SC', sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* 动效曲线 */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (max-width: 960px) {
+  :root {
+    --section: 64px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --section: var(--section-mobile);
+  }
+}
