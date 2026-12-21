@@ -4,7 +4,6 @@
 import rainbowCannonCover from '../assets/covers/rainbow-cannon.webp'
 import tetrisCover from '../assets/covers/tetris.webp'
 import beachToastCover from '../assets/covers/beach-toast.webp'
-import rabbitCover from '../assets/covers/rabbit-search.webp'
 import lianliankanCover from '../assets/covers/lianliankan-forest.webp'
 import xiangqiCover from '../assets/covers/xiangqi.webp'
 import daxiguaCover from '../assets/covers/daxigua.webp'
@@ -257,29 +256,6 @@ export const works = [
       '把相同的饮料杯拖到一起碰杯升级',
       '盯紧上方订单栏，优先合成目标饮品',
       '连续交付订单可获得更多金币奖励',
-    ],
-  },
-  {
-    id: 'rabbit',
-    title: 'FIND RABBITS',
-    subtitle: '兔子找兔子',
-    group: '试玩',
-    type: '寻物',
-    label: '观察找兔',
-    dimension: '2D',
-    colors: ['#ffa95b', '#ffe29c'],
-    cover: rabbitCover,
-    description: '寻物观察试玩：对照底部目标栏，在热闹街景兔群里限时点出同款小兔子',
-    engine: 'Cocos Creator 3.x',
-    platform: 'Web / H5',
-    tags: ['寻物', '找兔子', '限时观察'],
-    hasPlayable: true,
-    playableSrc: '/playable/rabbit.html',
-    iframeTip: '对照底部目标栏，点出画面里的同款小兔子',
-    controls: [
-      '先看底部目标栏里要找的兔子外形和动作',
-      '在热闹小镇街景和兔群里找出并点中同款',
-      '倒计时结束前找齐全部目标即可过关',
     ],
   },
   {

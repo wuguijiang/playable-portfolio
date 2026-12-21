@@ -110,7 +110,6 @@ export const topCropWorkIds = new Set([
   'tetris',
   'daxigua',
   'xiangqi',
-  'rabbit',
   'vegetable-ninja',
   'civilizations-war',
   'balls',
